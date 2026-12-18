@@ -293,7 +293,12 @@ export function Player({ s, update }: Props) {
       tabIndex={-1}
     >
       <div className="toolbar">
-        <img src="/mark.svg" width="44" height="44" alt="" />
+        <img
+          src={import.meta.env.BASE_URL + "mark.svg"}
+          width="44"
+          height="44"
+          alt=""
+        />
         <div>
           <h1>{l.name}</h1>
           <small>{s.grade} классы</small>

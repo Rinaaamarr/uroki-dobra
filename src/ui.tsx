@@ -13,6 +13,7 @@ export function Start() {
     </a>
   );
 }
+const base = import.meta.env.BASE_URL;
 export function Art({
   name,
   alt = "",
@@ -26,8 +27,7 @@ export function Art({
     <img
       {...(name === "together"
         ? {
-            srcSet:
-              "/heart-400.webp 400w, /heart-680.webp 680w, /heart-960.webp 960w, /heart-1254.webp 1254w",
+            srcSet: `${base}heart-400.webp 400w, ${base}heart-680.webp 680w, ${base}heart-960.webp 960w, ${base}heart-1254.webp 1254w`,
             sizes: "(max-width:720px) min(68vw,318px), min(40vw,620px)",
             fetchPriority: "high" as const,
             width: 1254,
@@ -40,14 +40,14 @@ export function Art({
               const el = e.currentTarget;
               if (el.hasAttribute("srcset")) {
                 el.removeAttribute("srcset");
-                el.src = "/together.webp";
+                el.src = base + "together.webp";
               }
             }
           : undefined
       }
       loading={eager ? "eager" : "lazy"}
       className={"toy " + name}
-      src={name === "together" ? "/heart-680.webp" : "/" + name + ".webp"}
+      src={base + (name === "together" ? "heart-680" : name) + ".webp"}
       alt={alt}
     />
   );

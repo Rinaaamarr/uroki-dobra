@@ -24,7 +24,12 @@ const links = [
 function Brand() {
   return (
     <a className="brand" href="#home">
-      <img src="/mark.svg" alt="" width="47" height="47" />
+      <img
+        src={import.meta.env.BASE_URL + "mark.svg"}
+        alt=""
+        width="47"
+        height="47"
+      />
       Уроки добра
     </a>
   );
