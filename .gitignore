@@ -1,0 +1,15 @@
+node_modules/
+dist/
+work/
+attachments/
+generated_images/
+output/
+scratch/
+shared/
+library-files/
+.env*
+*.pdf
+*.pem
+*.key
+*.log
+.DS_Store
