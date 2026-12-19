@@ -4,6 +4,37 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Уроки добра</title>
+    <!-- Yandex.Metrika counter -->
+    <script>
+      if (["rinaaamarr.github.io", "uroki-dobra.vercel.app"].includes(location.hostname)) {
+        (function (m, e, t, r, i, k, a) {
+          m[i] = m[i] || function () {
+            (m[i].a = m[i].a || []).push(arguments);
+          };
+          m[i].l = Date.now();
+          for (var j = 0; j < e.scripts.length; j++) {
+            if (e.scripts[j].src === r) return;
+          }
+          k = e.createElement(t);
+          a = e.getElementsByTagName(t)[0];
+          k.async = true;
+          k.src = r;
+          a.parentNode.insertBefore(k, a);
+        })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js?id=115218635", "ym");
+
+        ym(115218635, "init", {
+          ssr: true,
+          webvisor: true,
+          clickmap: true,
+          ecommerce: "dataLayer",
+          referrer: document.referrer,
+          url: location.href,
+          accurateTrackBounce: true,
+          trackLinks: true
+        });
+      }
+    </script>
+    <!-- /Yandex.Metrika counter -->
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ru_RU" />
     <meta property="og:title" content="Уроки добра" />
@@ -68,6 +99,7 @@
     />
   </head>
   <body style="margin: 0">
+    <noscript><div><img src="https://mc.yandex.ru/watch/115218635" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
     <div id="arrival" role="status">
       <img src="/mark.svg" width="56" height="56" alt="" />Уроки добра
     </div>

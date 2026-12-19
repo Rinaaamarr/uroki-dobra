@@ -69,7 +69,7 @@ export function Poster({
     "Люди получат нужную им поддержку.",
   ][groups.indexOf(p.who)];
   return (
-    <div className="poster">
+    <div className="poster ym-hide-content">
       <div className="printTitle">Доска добрых дел</div>
       <Heading>
         {p.title.trim() || "Вместе мы можем " + p.ideas[0]?.toLowerCase()}
@@ -154,7 +154,7 @@ export function Board({
     ? "Обсудите, как проверить запрос."
     : "Сначала спросим, а потом решим.";
   return (
-    <div className={"board board" + i}>
+    <div className={"board board" + i + " ym-hide-content"}>
       <h2>{stages[i - 1]}</h2>
       {i === 5 ? (
         <>
@@ -282,6 +282,7 @@ export function Board({
                 <label key={k}>
                   {k === "title" ? "Название дела" : "Ожидаемый результат"}
                   <input
+                    className="ym-disable-keys"
                     name={k}
                     autoComplete="off"
                     value={p[k]}
@@ -323,6 +324,7 @@ export function Board({
                 <label>
                   {edit >= 0 && stages[i - 1]}
                   <input
+                    className="ym-disable-keys"
                     autoComplete="off"
                     name="proposal"
                     aria-label={stages[i - 1]}
